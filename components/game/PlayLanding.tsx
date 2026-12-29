@@ -296,7 +296,7 @@ function WhyDemo() {
     <div className="border-y border-[rgba(15,29,36,.12)] bg-[#ebe7de]">
       <Band className="grid grid-cols-[.9fr_1.1fr] items-center gap-14 max-lg:grid-cols-1 max-lg:gap-10">
         <div>
-          <div className={cn(eyebrow, "text-[var(--gold-ink)]")}>The Why chain</div>
+          <div className={cn(eyebrow, "text-[#805808]")}>The Why chain</div>
           <h2 className="mt-2 font-display text-[clamp(38px,4.6vw,64px)] leading-[1] font-semibold tracking-tight">
             Every change
             <br />
